@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "calibra": {
+      "command": "uvx",
+      "args": ["calibra-mcp"]
+    }
+  }
+}
